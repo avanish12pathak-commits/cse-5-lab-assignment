@@ -1,0 +1,72 @@
+body {
+    font-family: Arial;
+    background: white;
+}
+
+.container {
+    border: 2px solid black;
+    padding: 15px;
+    background: #f5f6f8;
+}
+
+h2 {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 12px;
+}
+
+.product {
+    width: 300px;
+    margin: 15px auto;
+    padding: 10px;
+    background: white;
+    border: 1px solid #ddd;
+}
+
+.shirt {
+    height: 155px;
+    background: #eee;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.shirt-shape {
+    width: 145px;
+    height: 150px;
+    background: #08794f;
+    clip-path: polygon(
+        20% 0, 80% 0, 100% 25%,
+        85% 35%, 80% 30%, 80% 100%,
+        20% 100%, 20% 30%, 15% 35%, 0 25%
+    );
+}
+
+.price {
+    color: green;
+    font-weight: bold;
+}
+
+.old {
+    color: gray;
+    text-decoration: line-through;
+}
+
+button {
+    width: 100%;
+    padding: 9px;
+    background: #0665c5;
+    color: white;
+    border: none;
+    border-radius: 4px;
+}
+
+footer {
+    text-align: center;
+    margin-top: 20px;
+    padding: 12px;
+    border-top: 1px solid gray;
+    line-height: 1.8;
+    font-weight: bold;
+}

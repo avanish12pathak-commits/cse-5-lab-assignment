@@ -1,0 +1,68 @@
+body {
+    font-family: Arial;
+}
+
+.container {
+    border: 2px solid black;
+    background: #f5f5f5;
+    padding: 10px;
+    min-height: 260px;
+}
+
+h2 {
+    text-align: center;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.card {
+    background: white;
+    text-align: center;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 3px 6px lightgray;
+}
+
+.card img {
+    max-width: 100%;
+}
+
+.card h3 {
+    font-size: 15px;
+}
+
+.card p {
+    font-size: 12px;
+    color: gray;
+}
+
+.card b {
+    font-size: 12px;
+}
+
+footer {
+    text-align: center;
+    margin-top: 30px;
+    padding: 15px;
+    border-top: 1px solid gray;
+    line-height: 1.8;
+    font-weight: bold;
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+    .products {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .products {
+        grid-template-columns: 1fr;
+    }
+}
