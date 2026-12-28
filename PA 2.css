@@ -1,0 +1,93 @@
+ body {
+    background-color: #eaf0f7;
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+.container {
+    background-color: white;
+    border: 2px solid #24496b;
+    border-radius: 12px;
+    padding: 15px;
+    width: 90%;
+    margin: auto;
+}
+
+h2 {
+    background-color: #102f52;
+    color: white;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+p {
+    color: #555;
+    font-size: 13px;
+}
+
+form {
+    background-color: #f5f8fc;
+    border: 2px solid #d5e0eb;
+    border-radius: 10px;
+    width: 65%;
+    margin: 15px auto;
+    padding: 15px;
+}
+
+h3 {
+    color: #102f52;
+    margin-top: 0;
+}
+
+.form-group {
+    display: flex;
+    align-items: center;
+    margin: 5px 0;
+}
+
+label {
+    width: 130px;
+    font-size: 12px;
+    font-weight: bold;
+    color: #26384c;
+}
+
+input, select, textarea {
+    width: 65%;
+    height: 25px;
+    border: 1px solid #aabaca;
+    border-radius: 5px;
+    padding: 3px;
+    font-size: 11px;
+}
+
+.gender {
+    font-size: 11px;
+}
+
+.gender input {
+    width: auto;
+    height: auto;
+}
+
+textarea {
+    resize: vertical;
+}
+
+.buttons {
+    text-align: center;
+    margin-top: 10px;
+}
+
+button {
+    background-color: #2877bd;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 9px 25px;
+    cursor: pointer;
+}
+
+button[type="reset"] {
+    background-color: #657585;
+}
